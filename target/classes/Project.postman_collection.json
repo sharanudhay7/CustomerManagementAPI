@@ -1,0 +1,179 @@
+{
+  "info": {
+    "_postman_id": "cf3b184a-9387-4cd5-b338-0d26eba5c76f",
+    "name": "Project",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "6994916"
+  },
+  "item": [
+    {
+      "name": "createcustomers",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{  \r\n  \"name\": \"saranya\",\r\n  \"email\": \"ss@tcs.com\",\r\n  \"annualSpend\": 800 ,\r\n  \"lastPurchaseDate\": \"2026-03-23\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/customers",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "customers"
+          ]
+        },
+        "description": "Create_customer"
+      },
+      "response": []
+    },
+    {
+      "name": "getById",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{  \r\n  \"name\": \"saranya\",\r\n  \"email\": \"sggs@tcs.com\",\r\n  \"annualSpend\": 900 ,\r\n  \"lastPurchaseDate\": \"2026-03-23\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/customers/f3f44f7a-14db-4af7-9e67-4c818f981e9f\t",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "customers",
+            "f3f44f7a-14db-4af7-9e67-4c818f981e9f\t"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateCustomerById",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"devi\",\r\n  \"email\": \"ss@tcs.com\",\r\n  \"annualSpend\": 0,\r\n  \"lastPurchaseDate\": \"2026-03-23\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/customers/f3f44f7a-14db-4af7-9e67-4c818f981e9f",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "customers",
+            "f3f44f7a-14db-4af7-9e67-4c818f981e9f"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "searchByName",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/customers/search/by-name?name=devi",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "customers",
+            "search",
+            "by-name"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "devi",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "searchByemail",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/customers/search/by-email?email=ss@tcs.com",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "customers",
+            "search",
+            "by-email"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "ss@tcs.com"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteCustomer",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:8080/customers/f3f44f7a-14db-4af7-9e67-4c818f981e9f",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "customers",
+            "f3f44f7a-14db-4af7-9e67-4c818f981e9f"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

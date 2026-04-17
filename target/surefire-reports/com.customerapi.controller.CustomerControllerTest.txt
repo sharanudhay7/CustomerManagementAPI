@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.customerapi.controller.CustomerControllerTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 36.40 s -- in com.customerapi.controller.CustomerControllerTest
